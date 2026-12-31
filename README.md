@@ -3,7 +3,7 @@
 Sunucuya tek tıkla katılmak için aşağıdaki güncel paketleri indirebilir, .jar dosyalarını doğrudan Minecraft mods klasörünüze sürükleyip bırakabilirsiniz.
 
 ## Sunucu Bilgileri
-- **Sunucu Adresi:** oyna.yorkoz.com.tr:25576
+- **Sunucu Adresi:** N/A
 - **Minecraft Sürümü:** 1.21.1
 - **Mod Yükleyici:** **NeoForge 21.1.269+** *(minimum 21.1.265)*
 - **Java:** **Java 21**
